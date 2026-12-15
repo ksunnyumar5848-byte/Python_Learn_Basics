@@ -45,3 +45,14 @@ result_way["Address"]="Hazaribag"
 print(result_way)
 print(result_way["age"])
 
+myitem=[item for item in frouts]
+
+print(myitem)
+
+
+mytupes=("hello" ,"bolo",20)
+
+text,text_2,marks=mytupes
+
+print(text)
+print(marks)
